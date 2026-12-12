@@ -16,7 +16,7 @@ public class AddCommand implements Command{
     @Override
     public void run(final String [] commandArgs) {
         try{
-            if(!Objects.equals(commandArgs.length, 1)){
+            if(commandArgs.length < 1){
                 help();
                 return;
             }
@@ -25,7 +25,7 @@ public class AddCommand implements Command{
                 f.createNewFile();
                 System.out.println("File created successfully at " + f.getAbsolutePath());
             }
-            final String taskDescription = commandArgs[0];
+            final String taskDescription = mapToTaskDescription(commandArgs);
             addTask(f, taskDescription);
         }
         catch(Exception e){
@@ -70,5 +70,14 @@ public class AddCommand implements Command{
         task.put("createdAt", System.currentTimeMillis());
         task.put("updatedAt", System.currentTimeMillis());
         return task;
+    }
+
+    private String mapToTaskDescription(String [] commandArgs){
+        StringBuilder taskDescription = new StringBuilder();
+        for(int i=0; i<commandArgs.length; i++){
+            taskDescription.append(commandArgs[i]);
+            taskDescription.append(" ");
+        }
+        return taskDescription.toString();
     }
 }
