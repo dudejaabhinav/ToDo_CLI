@@ -139,6 +139,6 @@ mvn package
 
 This project is open source and available for personal use.
 
-## Author
+## Project URL
 
-Built with ☕ and Java
+https://github.com/dudejaabhinav/ToDo_CLI
