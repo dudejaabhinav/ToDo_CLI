@@ -141,5 +141,5 @@ This project is open source and available for personal use.
 
 ## Project URL
 
-https://github.com/dudejaabhinav/ToDo_CLI
-https://roadmap.sh/projects/task-tracker
+[ToDo_CLI](https://github.com/dudejaabhinav/ToDo_CLI)<br>
+[Roadmap.sh Task Tracker](https://roadmap.sh/projects/task-tracker)
